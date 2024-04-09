@@ -1,4 +1,4 @@
-# <img src="https://github.com/final-kms/main/assets/150432433/b85e9a6c-267c-4788-9aeb-dea171711574" width="29" height="29"> UMUL Wiki
+# <img src="https://github.com/final-kms/main/assets/150432433/b85e9a6c-267c-4788-9aeb-dea171711574" width="28" height="28"> UMUL Wiki
 ### 01 소개 <br><br>
 
 > 우리들의 물음표, **우물(UMUL)** 입니다. 
