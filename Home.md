@@ -13,11 +13,11 @@
 ***
 ### 02 기획 문서
 <li> ⏰ WBS
-<li>  프로젝트 기획서
-<li> 요구사항 정의서 
-<li> 화면 설계서
-<li>  시스템 아키텍처
-<li> ERD
-<li> 인터페이스 정의서 
-<li> 단위 테스트 시나리오
+<li> :bookmark_tabs: 프로젝트 기획서
+<li> :thought_balloon: 요구사항 정의서 
+<li> 🌄 화면 설계서
+<li> :closed_lock_with_key: 시스템 아키텍처
+<li> :twisted_rightwards_arrows: ERD
+<li> :pushpin: 인터페이스 정의서 
+<li> :couple: 단위 테스트 시나리오
 
