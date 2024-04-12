@@ -1,4 +1,5 @@
-우리들의 일정 관리, WBS 페이지 입니다. 2달 간의 프로젝트 일정을 확인할 수 있습니다.
+우리들의 일정 관리, WBS 페이지 입니다. <br>
+WBS 페이지에서는 프로젝트 2달 간의 일정을 확인할 수 있습니다.
 
 WBS v1.0 <br>
 [HW-Final Project - WBS v1.0](https://github.com/final-kms/main/files/14952754/HW-Final.Project.-.WBS.v1.0.pdf)
