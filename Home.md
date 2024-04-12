@@ -12,12 +12,12 @@
 <br><br>
 ***
 ### 02 기획 문서
-<li> ⏰ WBS
-<li> :bookmark_tabs: 프로젝트 기획서
-<li> :thought_balloon: 요구사항 정의서 
-<li> 🌄 화면 설계서
-<li> :closed_lock_with_key: 시스템 아키텍처
-<li> :twisted_rightwards_arrows: ERD
-<li> :pushpin: 인터페이스 정의서 
-<li> :couple: 단위 테스트 시나리오
+- ⏰ _[WBS](https://github.com/final-kms/main/wiki/WBS)_
+- :bookmark_tabs: _[프로젝트 기획서](https://github.com/final-kms/main/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)_
+- :thought_balloon: _[요구사항 정의서](https://github.com/final-kms/main/wiki/%F0%9F%92%AD-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C)_
+- 🌄 화면 설계서
+- :closed_lock_with_key: 시스템 아키텍처
+- :twisted_rightwards_arrows: ERD
+- :pushpin: 인터페이스 정의서 
+- :couple: 단위 테스트 시나리오
 
