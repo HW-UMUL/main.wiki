@@ -23,9 +23,9 @@
 <br><br>
 ***
 ### 03 배포 방법
-#### [Backend](https://github.com/final-kms/main/pull/91)
-#### [Frontend](https://github.com/final-kms/main/pull/92)
+- 🐙[Backend](https://github.com/final-kms/main/pull/91)
+- 🐉[Frontend](https://github.com/final-kms/main/pull/92)
 <br><br>
 ***
 ### 03 테스트 방법
-#### [Jenkins](https://github.com/final-kms/main/tree/jenkins)
+- 🐋[Jenkins](https://github.com/final-kms/main/tree/jenkins)
