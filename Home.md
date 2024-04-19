@@ -12,14 +12,14 @@
 <br><br>
 ***
 ### 02 기획 문서
-- ⏰ _[WBS](https://github.com/final-kms/main/wiki/WBS)_
-- :bookmark_tabs: _[프로젝트 기획서](https://github.com/final-kms/main/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)_
-- :thought_balloon: _[요구사항 정의서](https://github.com/final-kms/main/wiki/%F0%9F%92%AD-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C)_
-- 🌄 _[화면 설계서](https://github.com/final-kms/main/wiki/%F0%9F%8C%84-%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%84%9C)_
-- :closed_lock_with_key: _[시스템 아키텍처](https://github.com/final-kms/main/wiki/%F0%9F%94%90-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)_
-- :twisted_rightwards_arrows: _[ERD](https://github.com/final-kms/main/wiki/%F0%9F%94%80-ERD)_
-- :pushpin: _[인터페이스 정의서](https://github.com/final-kms/main/wiki/%F0%9F%93%8C-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4-%EC%A0%95%EC%9D%98%EC%84%9C)_
-- :couple: _[단위 테스트 시나리오](https://github.com/final-kms/main/wiki/%F0%9F%91%AB-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)_
+- ⏰ _[WBS](https://github.com/final-kms/main/wiki/%EA%B8%B0%ED%9A%8D-%EB%AC%B8%EC%84%9C-%7C-WBS)_
+- :bookmark_tabs: _[프로젝트 기획서](https://github.com/final-kms/main/wiki/%EA%B8%B0%ED%9A%8D-%EB%AC%B8%EC%84%9C-%7C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)_
+- :thought_balloon: _[요구사항 정의서](https://github.com/final-kms/main/wiki/%EA%B8%B0%ED%9A%8D-%EB%AC%B8%EC%84%9C-%7C-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C)_
+- 🌄 _[화면 설계서](https://github.com/final-kms/main/wiki/%EA%B8%B0%ED%9A%8D-%EB%AC%B8%EC%84%9C-%7C-%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%84%9C)_
+- :closed_lock_with_key: _[시스템 아키텍처](https://github.com/final-kms/main/wiki/%EA%B8%B0%ED%9A%8D-%EB%AC%B8%EC%84%9C-%7C-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)_
+- :twisted_rightwards_arrows: _[ERD](https://github.com/final-kms/main/wiki/%EA%B8%B0%ED%9A%8D%EB%AC%B8%EC%84%9C-%7C-ERD)_
+- :pushpin: _[인터페이스 정의서](https://github.com/final-kms/main/wiki/%EA%B8%B0%ED%9A%8D-%EB%AC%B8%EC%84%9C-%7C-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4-%EC%A0%95%EC%9D%98%EC%84%9C)_
+- :couple: _[단위 테스트 시나리오](https://github.com/final-kms/main/wiki/%EA%B8%B0%ED%9A%8D-%EB%AC%B8%EC%84%9C-%7C-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)_
 <br><br>
 ***
 ### 03 배포 방법
