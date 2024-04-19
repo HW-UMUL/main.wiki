@@ -22,8 +22,10 @@
 - :couple: _[단위 테스트 시나리오](https://github.com/final-kms/main/wiki/%F0%9F%91%AB-%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)_
 <br><br>
 ***
-### 03 실행 방법
-- 
--
--
--
+### 03 배포 방법
+#### [Backend](https://github.com/final-kms/main/pull/91)
+#### [Frontend](https://github.com/final-kms/main/pull/92)
+<br><br>
+***
+### 03 테스트 방법
+#### [Jenkins](https://github.com/final-kms/main/tree/jenkins)
