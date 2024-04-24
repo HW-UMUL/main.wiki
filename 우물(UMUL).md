@@ -28,7 +28,8 @@
 <br><br>
 ***
 ### 04 주요 기능
-- 주요 기능
+- 🎠[주요 기능](https://github.com/HW-UMUL/main/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
+
 <br>
 
 ---
