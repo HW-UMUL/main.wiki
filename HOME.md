@@ -11,7 +11,7 @@
 [우리들의 물음표, 우물](https://umul.site)
 <br><br>
 ***
-### 02 기획 문서
+### 02 문서
 - ⏰ _[WBS](https://github.com/final-kms/main/wiki/%EA%B8%B0%ED%9A%8D-%EB%AC%B8%EC%84%9C-%7C-WBS)_
 - :bookmark_tabs: _[프로젝트 기획서](https://github.com/final-kms/main/wiki/%EA%B8%B0%ED%9A%8D-%EB%AC%B8%EC%84%9C-%7C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)_
 - :thought_balloon: _[요구사항 정의서](https://github.com/final-kms/main/wiki/%EA%B8%B0%ED%9A%8D-%EB%AC%B8%EC%84%9C-%7C-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C)_
