@@ -27,5 +27,11 @@
 - 🐉[Frontend](https://github.com/final-kms/main/pull/92)
 <br><br>
 ***
-### 04 테스트 방법
+### 04 주요 기능
+- 주요 기능
+<br>
+
+---
+
+### 05 테스트 방법
 - 🐋[Jenkins](https://github.com/final-kms/main/tree/jenkins)
